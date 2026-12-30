@@ -1,6 +1,7 @@
 ---
 name: campaign-roi-calculator
-description: Calculates marketing campaign performance from spend, revenue and funnel counts: CTR, CPC, CPA, ROAS and ROI. Use when asked whether a campaign paid off, how channels compare on cost per acquisition, or for a campaign performance summary.
+description: >-
+  Calculates marketing campaign performance from spend, revenue and funnel counts: CTR, CPC, CPA, ROAS and ROI. Use when asked whether a campaign paid off, how channels compare on cost per acquisition, or for a campaign performance summary.
 license: MIT
 compatibility: Python 3.9+ (standard library only) for the bundled scripts
 metadata:
